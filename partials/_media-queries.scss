@@ -1,0 +1,13 @@
+@mixin tablet {
+    
+    @media ( width < $medium){
+        @content
+    }
+    
+};
+
+@mixin mobile {
+    @media (width < $small){
+        @content
+    }
+}
